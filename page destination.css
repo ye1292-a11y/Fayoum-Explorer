@@ -1,7 +1,7 @@
 ﻿
 
 	.ima {
-		background-image: linear-gradient(rgba(0,0,0,0.1),rgb(0,0,0,0.1)),url("backgroundpicture.jpg");
+		background-image: linear-gradient(rgba(0,0,0,0.1),rgb(0,0,0,0.1)),url("images/backgroundpicture.jpg");
 		background-size: cover;
 		background-position: center;
 		background-repeat: no-repeat;
