@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Aguafina+Script&family=Lugrasimo&family=Pacifico&family=Poppins:ital@0;1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Aguafina+Script&family=Lugrasimo&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,400;0,700;1,400&display=swap');
 
+
 .header {
     display: flex;
     justify-content: space-between;
@@ -10,8 +11,7 @@
     padding: 45px;
     border-radius: 5px;
 }
-
-.brand-icon {
+    .brand-icon {
     width: 80px;
     height: 72px;
     flex-shrink: 0;
