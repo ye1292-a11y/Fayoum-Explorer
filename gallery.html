@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Gallery | Fayoum Explorer</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body class="gallery-page">
+
+<!-- ========== NAVIGATION ========== -->
+<!-- <header class="gallery-header">
+  <a class="gallery-logo" href="index.html">
+    <svg viewBox="0 0 40 28" width="44" height="31" aria-hidden="true"><path d="M0 28 L14 6 L22 18 L28 10 L40 28Z" fill="#fff"/><path d="M0 28 H40" stroke="#7fd6a4" stroke-width="3"/></svg>
+    <span>FAYOUM<br>EXPLORER</span>
+  </a>
+  <nav class="gallery-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="activities.html">Activities</a>
+    <a href="plan.html">Plan Your Trip</a>
+    <a href="gallery.html" class="gallery-nav-active">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="gallery-search" href="gallery.html" aria-label="Search">&#9906;</a>
+</header> -->
+
+    <div class="container">
+        <header class="header">
+            <a href="#" class="brand">
+                <svg class="brand-icon"
+                     viewBox="20 40 230 195"
+                     fill="currentColor"
+                     aria-hidden="true">
+                    <path d="M24 167 C56 131, 92 84, 124 43 C136 62, 149 79, 163 93 C154 91, 146 89, 139 88 C144 97, 149 106, 155 114 C143 106, 133 99, 125 93 C112 110, 95 127, 73 143 C97 134, 118 122, 135 108 C131 124, 120 137, 103 146 C76 158, 49 164, 24 167 Z" />
+                    <path d="M84 164 C112 146, 137 125, 154 107 C160 106, 166 106, 171 107 C167 112, 164 117, 162 122 C174 110, 184 98, 193 87 C213 109, 232 132, 248 154 C218 142, 186 137, 154 141 C127 145, 104 153, 84 164 Z" />
+                    <path d="M108 168 C139 154, 179 151, 219 163 C187 159, 156 164, 132 174 C122 177, 114 174, 108 168 Z" />
+                    <path d="M35 184 C72 167, 114 169, 152 182 C182 192, 212 186, 238 176 C214 194, 180 202, 146 192 C110 181, 72 179, 35 184 Z" />
+                    <path d="M62 202 C98 193, 132 206, 164 214 C190 220, 214 211, 232 198 C216 220, 188 234, 156 231 C122 228, 94 208, 62 202 Z" />
+                </svg>
+
+
+                <div class="logo">FAYOUM<br /> EXPLORER</div>
+            </a>
+            <nav class="items">
+                <ul>
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Plan Your Trip</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li>
+                        <div class="search">
+
+                            <img src="images/search.png" />
+                            <input type="search" placeholder="search" />
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+<main>
+  <!-- ========== HERO ========== -->
+  <section class="gallery-hero" style="background-image: url('images/gallery-hero.jpg');">
+    <h1>Our Gallery</h1>
+    <p>Capture the beauty of Fayoum</p>
+  </section>
+
+  <!-- ========== FILTER + GRID ========== -->
+  <section class="gallery-section" aria-label="Photo gallery">
+    <!-- Radio buttons drive the filter with CSS only (no JavaScript) -->
+    <input type="radio" name="gallery-filter" id="gallery-f-all" checked>
+    <input type="radio" name="gallery-filter" id="gallery-f-nature">
+    <input type="radio" name="gallery-filter" id="gallery-f-culture">
+    <input type="radio" name="gallery-filter" id="gallery-f-activities">
+
+    <div class="gallery-categories">
+      <label for="gallery-f-all">All</label>
+      <label for="gallery-f-nature">Nature</label>
+      <label for="gallery-f-culture">Culture</label>
+      <label for="gallery-f-activities">Activities</label>
+    </div>
+
+    <div class="gallery-grid">
+      <figure class="gallery-item gallery-nature"><img src="images/wadi-rayyan.jpg" alt="Wadi El Rayan waterfalls"></figure>
+      <figure class="gallery-item gallery-nature gallery-activities"><img src="images/lake-qarun.jpg" alt="Sailboat on Lake Qarun"></figure>
+      <figure class="gallery-item gallery-nature"><img src="images/wadi-hitan.jpg" alt="Wadi El Hitan desert formations"></figure>
+      <figure class="gallery-item gallery-culture"><img src="images/tunis-village.jpg" alt="Colorful houses of Tunis Village"></figure>
+      <figure class="gallery-item gallery-nature"><img src="images/oasis-palms.jpg" alt="Palm trees at an oasis"></figure>
+      <figure class="gallery-item gallery-culture"><img src="images/heritage-ruins.jpg" alt="Historical architecture in Fayoum"></figure>
+      <figure class="gallery-item gallery-activities"><img src="images/sandboarding.jpg" alt="Sandboarding on the dunes"></figure>
+      <figure class="gallery-item gallery-nature"><img src="images/fayoum-landscape.jpg" alt="Fayoum lake landscape with trees"></figure>
+    </div>
+  </section>
+</main>
+
+
+<!-- <footer class="gallery-footer">
+  <div class="gallery-footer-brand">
+    <a class="gallery-logo" href="index.html">
+      <svg viewBox="0 0 40 28" width="44" height="31" aria-hidden="true"><path d="M0 28 L14 6 L22 18 L28 10 L40 28Z" fill="#fff"/><path d="M0 28 H40" stroke="#7fd6a4" stroke-width="3"/></svg>
+      <span>FAYOUM<br>EXPLORER</span>
+    </a>
+    <p>Discover the beauty of Fayoum</p>
+    <p class="gallery-social">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">&#9711;</a>
+      <a href="#" aria-label="YouTube">&#9654;</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+    </p>
+  </div>
+
+  <div>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="plan.html">Plan Your Trip</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div>
+    <h2>Contact Us</h2>
+    <p>&#9742; +20 100 123 4567</p>
+    <p>&#9993; info@fayoumexplorer.com</p>
+    <p>&#9906; Fayoum, Egypt</p>
+  </div>
+
+  <div>
+    <h2>Newsletter</h2>
+    <p>Get the latest travel tips!</p>
+    <form class="gallery-newsletter" action="contact.html">
+      <label class="gallery-hidden" for="gallery-email">Your email</label>
+      <input id="gallery-email" type="email" placeholder="Your Email">
+      <button type="submit" aria-label="Subscribe">&#10148;</button>
+    </form>
+  </div>
+
+
+  <svg class="gallery-leaves" viewBox="0 0 80 80" aria-hidden="true">
+    <path d="M10 78 Q12 40 40 8" stroke="#a9dfc0" stroke-width="2" fill="none"/>
+    <path d="M40 8 Q62 26 40 46Z" fill="#cfe9d6"/><path d="M28 36 Q50 48 30 66Z" fill="#a9dfc0"/>
+    <path d="M24 56 Q4 44 18 26Z" fill="#cfe9d6"/><path d="M16 74 Q40 64 52 70 Q36 82 16 74Z" fill="#8fcfaa"/>
+  </svg>
+
+  <p class="gallery-copy">&copy; 2026 Fayoum Explorer. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html> -->
+<!-- footer -->
+<footer>
+    <div class="foot">
+        <div class="footer-logo">
+            <a href="#" class="brand">
+                <svg class="brand-icon"
+                     viewBox="20 40 230 195"
+                     fill="currentColor"
+                     aria-hidden="true">
+                    <path d="M24 167 C56 131, 92 84, 124 43 C136 62, 149 79, 163 93 C154 91, 146 89, 139 88 C144 97, 149 106, 155 114 C143 106, 133 99, 125 93 C112 110, 95 127, 73 143 C97 134, 118 122, 135 108 C131 124, 120 137, 103 146 C76 158, 49 164, 24 167 Z" />
+                    <path d="M84 164 C112 146, 137 125, 154 107 C160 106, 166 106, 171 107 C167 112, 164 117, 162 122 C174 110, 184 98, 193 87 C213 109, 232 132, 248 154 C218 142, 186 137, 154 141 C127 145, 104 153, 84 164 Z" />
+                    <path d="M108 168 C139 154, 179 151, 219 163 C187 159, 156 164, 132 174 C122 177, 114 174, 108 168 Z" />
+                    <path d="M35 184 C72 167, 114 169, 152 182 C182 192, 212 186, 238 176 C214 194, 180 202, 146 192 C110 181, 72 179, 35 184 Z" />
+                    <path d="M62 202 C98 193, 132 206, 164 214 C190 220, 214 211, 232 198 C216 220, 188 234, 156 231 C122 228, 94 208, 62 202 Z" />
+                </svg>
+
+
+                <div class="logo">FAYOUM<br /> EXPLORER</div>
+                <br />
+
+            </a>
+            <h3 class="h">Discover the Beauty of Fayoum</h3>
+            <div class="photo">
+                <img src="images/face.png" />
+                <img class="ins" src="images/instagram.png" />
+                <img class="yout" src="images/youtube.png" />
+                <img src="images/linkedin.png" />
+            </div>
+
+        </div>
+        <div class="links">
+            <h3>Quick Linkes</h3>
+            <ul>
+                <li>
+                    <div id="home">
+                        <img src="images/home2.png" />
+                        <a href="#">Home</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="images/loction.png" />
+                        <a href="#">Destinations</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="images/active.png" />
+                        <a href="#">Activities</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="images/calender.png" />
+                        <a href="#">Plan Your Trip</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="images/imageicon.png" />
+                        <a href="#">Gallery</a>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <img src="images/mail.png" />
+                        <a href="#">Contact</a>
+                    </div>
+                </li>
+            </ul>
+
+        </div>
+        <div class="contact">
+            <h3>Contact Us</h3>
+            <div>
+                <a href="tel:01508075788">
+                    <img src="images/tele.png" />
+                    0123456789
+                </a>
+
+            </div>
+            <div>
+                <a href="mailto:yasmeenelsayed702@gmail.com">
+                    <img src="images/mail.png" />
+                    info@fayoumexplorer.com
+                </a>
+
+            </div>
+            <div>
+                <a href="https://maps.app.goo.gl/HPFo35fRJyGFWpgb7" target="_blank">
+                    <img src="images/loction.png" />
+                    Fayoum, Egypt
+                </a>
+
+            </div>
+
+        </div>
+        <div class="col">
+            <h3>Newsletter</h3>
+            <p>Get the letter travel trips!</p>
+            <form class="form">
+                <input type="email" placeholder="your email" required />
+
+                <button type="submit" class="sent">
+                    <img class="send-icon" src="images/send.png" />
+                </button>
+
+            </form>
+        </div>
+    </div>
+        <div class="bottom">
+            <p class="copy">&copy; 2025 Fayoum Explorer. All Rights Reserved.</p>
+        </div>
+   
+</footer>
+</div>
+</body>
+</html>
