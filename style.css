@@ -24,54 +24,11 @@ body{
 }
 
 
-.brand-icon {
-    width: 80px;
-    height: 72px;
-    flex-shrink: 0;
-    position:relative;
-    top:3px;
-    gap:14px;
-}
-.logo {
-    color: white;
-    font-size: 22px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    margin-left:6px;
-    margin-top:6px;
-}
-.items ul {
-    display: flex;
-    list-style-type: none;
-    gap: 35px;
-    padding-right: 40px;
-    align-items: center;
-    font-size:18px;
-    
-}
-a{display:flex;
-    text-decoration:none;
-    color:white;
-}
-.search{
-    display:flex;
-   gap:5px;
-    align-items:center
-}
-.search input{
-    display:none;
-}
-    .search:hover input {
-        display: block;
-        cursor: pointer;
-        border-radius: 10px;
-        border: none
-        
-    }
+
 .maine {
     width: 100%;
     min-height:350px;
-    background-image:url(C:/Users/yasme/Downloads/main.jpeg);
+    background-image:url(images/main.jpeg);
     background-repeat:no-repeat;
     background-position:center;
     background-size:cover;
@@ -269,12 +226,17 @@ a{display:flex;
     transform:translateY(5px);
     box-shadow:rgba(0,0,0,0.12) 10px 0;
 }
+/*footer {
+    background-color: #064E3b;
+    width:100%;
+    padding-bottom:10px;
+}
 .foot {
     background-color: #064E3b;
-    padding: 45px;
+    padding:25px 40px 15px;
     border-radius: 5px;
     margin-top: 15px;
-    padding-top: 5px;
+    
     display: grid;
     grid-template-columns:1.4fr 0.9fr 1fr 1.3fr;
    
@@ -342,23 +304,54 @@ a{display:flex;
     align-items:center;
     gap:5px;
 }
-.newsletter p{
-    color:white;
-    font-size:16px;
-    font-weight:500;
+.col p {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
 }
-.newsletter input {
+form {
+    display: flex;
+    align-items: center;
+}
+
+.form input {
     border-radius: 10px;
     outline: none;
     margin-top: 5px;
     text-align: center;
     padding: 5px;
-    border:none;
+    border: none;
 }
+
+input:hover {
+    background-color: antiquewhite;
+}
+.bottom{
+    width:100%;
+    display:block;
+
+
+}
+
+.copy {
+    width: 100%;
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    align-content:center;
+    color:white;
+}
+.sent {
+    background: transparent;
+    border: none;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+
 #m:hover{
     background-color:antiquewhite;
 }
-.foot {
-    border-bottom: 5px solid  #387d6b66;
-    padding-bottom: 5px;
-}
+*/
