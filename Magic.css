@@ -1,0 +1,172 @@
+﻿.banner {
+	background: url("https://www.shouf.io/cdn/shop/products/294534578_760031241788012_9120103618805245081_n-686413.jpg?v=1765359525") center / cover no-repeat;
+	width: 100%;
+	height: 400px;
+	display: flex;
+	align-items: center;
+	padding: 0 5%;
+	box-sizing: border-box;
+	clip-path: ellipse(100% 100% at 50% 50%);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Banner Text */
+.banner-text h1 {
+	font-family: Georgia, serif;
+	font-size: 48px;
+	color: #064E3b;
+	margin: 0 0 15px;
+	max-width: 500px;
+	line-height: 1.2;
+}
+
+.banner-text p {
+	font-family: Arial, sans-serif;
+	font-size: 22px;
+	font-weight: bold;
+	color: #064E3b;
+	margin: 0;
+}
+
+/* Responsive Banner */
+@media (max-width: 900px) {
+	.banner {
+		height: 400px;
+	}
+
+	.banner-text h1 {
+		font-size: 28px;
+	}
+
+	.banner-text p {
+		font-size: 16px;
+	}
+}
+/* Body */
+body {
+	overflow-x: hidden;
+	background-color: antiquewhite;
+	width: 100%;
+	margin: 0;
+}
+
+/* Section Title */
+.section-title {
+	color: #064E3b;
+	font-family: Georgia, serif;
+	text-align: center;
+}
+
+/* Images */
+.image {
+	width: 300px;
+	height: auto;
+	border-radius: 10px;
+}
+
+/* Cards Container */
+.cards {
+	display: flex;
+	gap: 15px;
+	padding: 0 3%;
+	flex-wrap: nowrap;
+}
+
+/* Individual Card */
+.card {
+	flex: 1 1 0;
+	min-width: 0;
+	background: antiquewhite;
+	border-radius: 20px;
+	overflow: hidden;
+	text-align: center;
+	padding-bottom: 15px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+	/* Card Images */
+	.card img {
+		width: 100%;
+		height: 150px;
+		object-fit: cover;
+		max-width: 100%;
+	}
+
+	/* Card Headings */
+	.card h3 {
+		font-family: Georgia, serif;
+		color: #064E3b;
+		margin: 12px 0 5px;
+	}
+
+	/* Card Paragraphs */
+	.card p {
+		margin: 0;
+		font-size: 14px;
+		color: #064E3b;
+	}
+
+/* Other Activities Section */
+.active {
+	display: flex;
+	align-items: center;
+	gap: 30px;
+	padding: 30px 5%;
+}
+
+/* Text Container */
+.kalam {
+	flex: 1;
+}
+
+	/* Other Activities Heading */
+	.kalam h2 {
+		font-family: Georgia, serif;
+		color: #064E3b;
+		font-size: 28px;
+		margin: 0 0 20px;
+	}
+
+	/* Activities List */
+	.kalam ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	/* List Items */
+	.kalam li {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		font-family: Arial, sans-serif;
+		font-size: 18px;
+		color: #333;
+		margin-bottom: 15px;
+	}
+
+		/* Custom Bullet */
+		.kalam li::before {
+			content: "◆";
+			color: #064E3b;
+			font-size: 20px;
+		}
+
+	/* List Text Color */
+	.kalam li {
+		color: #064E3b;
+	}
+
+/* Image Container */
+.immg {
+	flex: 1.5;
+}
+
+	/* Other Activities Image */
+	.immg img {
+		width: 100%;
+		height: 280px;
+		object-fit: cover;
+		border-radius: 20px;
+		display: block;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+	}
