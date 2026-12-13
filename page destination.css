@@ -84,7 +84,7 @@ section.com h2 {
 		margin: 0 auto;
 	}
 
-	th {
+	.com th {
 		background-color: #006052;
 		color: white;
 		padding: 15px;
