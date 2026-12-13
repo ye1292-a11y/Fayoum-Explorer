@@ -1,51 +1,52 @@
 
+
 body {
     background-color: #F5F2E5;
 }
 
 /*header {
     background-color: #11443E;
-    height: 150px;
+    height: 75px;
     color: aliceblue;
-    border-radius: 20px;
+    border-radius: 10px;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
 
-    padding: 0 20px;
+    padding: 0 10px;
 }*/
 
 /*.brand {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 5px;
 }*/
 
 /*img {
-    width: 230px;
-    height: 170px;
+    width: 115px;
+    height: 85px;
     object-fit: contain;
 }*/
 
 /*.name h3 {
     margin: 0;
-    font-size: 40px;
+    font-size: 20px;
     text-transform: uppercase;
-    letter-spacing: 4px;
+    letter-spacing: 2px;
 }
 
 .links {
     display: flex;
     align-items: center;
-    gap: 50px;
-    padding-right: 230px;
+    gap: 25px;
+    padding-right: 115px;
 }
 
 .links a {
     color: white;
     text-decoration: none;
-    font-size: 48px;
+    font-size: 24px;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     font-weight: 200;
 }
@@ -55,9 +56,8 @@ a:hover {
 }*/
 
 .sec {
-    
     width: 100%;
-    height: 220px;
+    height: 110px;
 
     background-image: url("images/Elegant Botanical Travel Banner.png");
     background-size: cover;
@@ -66,77 +66,75 @@ a:hover {
 
     color: #11443E;
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 30px;
-    padding-left: 40px;
+    font-size: 15px;
+    padding-left: 20px;
     box-sizing: border-box;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
-    border-radius: 20px;
+    border-radius: 10px;
 }
+
 .sec h1 {
-    font-size: 55px;
-    margin: 0 0 15px 0;
-    padding-left: 35px;
+    font-size: 27.5px;
+    margin: 0 0 7.5px 0;
+    padding-left: 17.5px;
 }
 
 .sec h4 {
-    font-size: 30px;
+    font-size: 15px;
     margin: 0;
 }
-.Steps h2{
+
+.Steps h2 {
     color: #11443E;
-    padding-left: 50px;
-    font-size: 60px;
+    padding-left: 25px;
+    font-size: 30px;
     margin-bottom: 0;
 }
-ol{
-    
-   
-    color: #11443E;
-    font-size: 40px;
-    padding-left: 70px ;
-   
 
-}
- ol li{
-    margin-bottom: 30px;
-    font-weight:900;
-}
-.aside1{
+ol {
     color: #11443E;
-    font-size: 50px;
+    font-size: 20px;
+    padding-left: 35px;
+}
+
+ol li {
+    margin-bottom: 15px;
+    font-weight: 900;
+}
+
+.aside1 {
+    color: #11443E;
+    font-size: 25px;
     font-weight: 800;
-    background-color:#C3D6C5;
-    border-radius: 30px;
-     padding: 10px;
-     width: 1000px;
-    height: 400px;
-     display: inline-block;
+    background-color: #C3D6C5;
+    border-radius: 15px;
+    padding: 5px;
+    width: 500px;
+    height: 200px;
+    display: inline-block;
     vertical-align: top;
-    margin-top: 30px;
-    margin-left: 50px;
-    caption-side:top;
-    
+    margin-top: 15px;
+    margin-left: 25px;
+    caption-side: top;
 }
-
-
 
 aside table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 20px;
-    height:80%;
+    font-size: 10px;
+    height: 80%;
     border-style: none;
-    border-width: 3px;
+    border-width: 1.5px;
 }
 
 aside th {
-    padding: 10px 5px;
+    padding: 5px 2.5px;
     text-align: center;
     border: none;
-    border-bottom: 1px solid #A9C3AC;
+    border-bottom: 0.5px solid #A9C3AC;
 }
 
 aside tr:last-child th {
@@ -149,224 +147,237 @@ aside tr:last-child th {
     width: 55%;
 }
 
-select{
-    font-size: 20px;
-    color:black;
+select {
+    font-size: 10px;
+    color: black;
     font-family: Arial, Helvetica, sans-serif;
-    width: 460px;
-    height: 30px;
-    border-radius: 6px;
+    width: 230px;
+    height: 15px;
+    border-radius: 3px;
 }
-.plan{
+
+.plan {
     color: #11443E;
-    text-align:  center;
-    font-size: 55px;
+    text-align: center;
+    font-size: 27.5px;
     padding-top: 0px;
 }
-input{
-    font-size: 20px;
-    color:black;
+
+input {
+    font-size: 10px;
+    color: black;
     font-family: Arial, Helvetica, sans-serif;
-    width: 450px;
-    height: 30px;
-    border-radius: 6px;
-
+    width: 225px;
+    height: 15px;
+    border-radius: 3px;
 }
-.Date{
+
+.Date {
+    font-size: 12.5px;
+    border: 2px solid #11443E;
+    width: 225px;
+}
+
+.site {
+    font-size: 13px;
+    border: 2px solid #11443E;
+    width: 230px;
+    height: 17.5px;
+}
+
+.juide {
+    font-size: 12.5px;
+    border: 2px solid #11443E;
+    width: 230px;
+    height: 17.5px;
+}
+
+.aside2 {
+    color: #11443E;
     font-size: 25px;
-    border: 4px solid #11443E ;
-    width: 450px;
-}
-.site{
-    font-size: 26px; 
-     border: 4px solid #11443E ;
-     width: 460px;
-     height: 35px;
-}
-.juide{
-    font-size: 25px; 
-     border: 4px solid #11443E ;
-     width: 460px;
-      height: 35px;
-}
-.aside2{
-
-color: #11443E;
-    font-size: 50px;
     font-weight: 800;
-    background-color:#C3D6C5;
-    border-radius: 30px;
-     padding: 7px;
-     width: 1000px;
-    height: 350px;
-     display: inline-block;
+    background-color: #C3D6C5;
+    border-radius: 15px;
+    padding: 3.5px;
+    width: 500px;
+    height: 175px;
+    display: inline-block;
     vertical-align: top;
-    margin-top: 20px;
-    margin-left: 40px;
-    caption-side:top;
-
+    margin-top: 10px;
+    margin-left: 20px;
+    caption-side: top;
 }
-.travel-style{
-    font-size: 25px; 
-     border: 4px solid #11443E ;
-     width: 460px;
-      height: 35px;
 
+.travel-style {
+    font-size: 12.5px;
+    border: 2px solid #11443E;
+    width: 230px;
+    height: 17.5px;
 }
+
 .aside2 {
     float: right;
     clear: right;
-    margin-right: 310px;
+    margin-right: 155px;
 }
+
 .adventure {
     color: #11443E;
     font-family: Georgia, 'Times New Roman', serif;
-    font-size: 70px;
+    font-size: 35px;
     font-weight: bold;
     font-style: italic;
     text-align: center;
     transform: rotate(-8deg);
-    width: 200px;
+    width: 100px;
     position: relative;
-    margin-left: 170px;
-    margin-top: 150px;
-
+    margin-left: 85px;
+    margin-top: 75px;
 }
 
 .adventure span {
     color: #11443E;
-    font-size: 40px;
+    font-size: 20px;
 }
+
 .route {
-    width: 1400px;
-    height: 500px;
+    width: 700px;
+    height: 250px;
     object-fit: contain;
-    margin-left: 270px;
-  margin-top:-420px;
+    margin-left: 135px;
+    margin-top: -210px;
 }
-button{
+
+button {
     color: aliceblue;
     background-color: #11443E;
-    border-radius: 30px;
-    width: 220px;
-    height: 44px;
-    font-size: 20px;
+    border-radius: 15px;
+    width: 110px;
+    height: 22px;
+    font-size: 10px;
     font-weight: 900;
     font-family: Arial, Helvetica, sans-serif;
-    margin-left: 380px;
+    margin-left: 190px;
 }
-main h2{
-    color:#F5F2E5;
+
+main h2 {
+    color: #F5F2E5;
     background-color: #11443E;
-    border-radius: 50px;
-    width: 300px;
-    height: 50px;
+    border-radius: 25px;
+    width: 150px;
+    height: 25px;
     text-align: center;
-    font-size: 40px;
-    margin-left: 40px;
+    font-size: 20px;
+    margin-left: 20px;
     background-image: url(images/Watercolor\ Green\ Leaf\ Branch.png);
     background-repeat: no-repeat;
-    background-size: 45px;
+    background-size: 22.5px;
     background-position: left center;
-    background-size: 80px;
-   
-    
+    background-size: 40px;
 }
+
 .Travel-Tips {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 15px;
     align-items: center;
     margin-right: 0;
-    margin-top: 70px;
+    margin-top: 35px;
 }
 
 .Travel-Tips div {
-    width: 600px;
-    height: 230px;
+    width: 300px;
+    height: 115px;
     background-image: url("images/Minimalist Sage Botanical Stationery.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     text-align: center;
-    padding: 10px;
+    padding: 5px;
     box-sizing: border-box;
-    border-radius: 50px;
-  box-shadow: 2px 4px 8px #B5C99A;
-  width: 22%;
-height: 300px;
-
+    border-radius: 25px;
+    box-shadow: 1px 2px 4px #B5C99A;
+    width: 22%;
+    height: 150px;
 }
 
 .Travel-Tips img {
     width: 100%;
-    height: 150px;
+    height: 75px;
     object-fit: contain;
     margin: 0;
 }
 
 .Travel-Tips h4 {
-    font-size: 30px;
+    font-size: 15px;
     color: #11443E;
     font-weight: bold;
-    
 }
 
-.sunglssses{
-    
-    
-    width: 200px;
-     height: 150px;
+.sunglssses {
+    width: 100px;
+    height: 75px;
     object-fit: contain;
-    padding: 10px;
+    padding: 5px;
     box-sizing: border-box;
 }
-.slip{
 
-
-    
-    width: 200px;
-    margin-left: 50px;
-     height: 150px;
+.slip {
+    width: 100px;
+    margin-left: 25px;
+    height: 75px;
     object-fit: contain;
-    padding: 10px;
-    box-sizing: border-box;
-
-
-}
-.Water{
-
-    
-    
-    width: 250px;
-    margin-left: 50px;
-     height: 150px;
-    object-fit: contain;
-    padding: 10px;
+    padding: 5px;
     box-sizing: border-box;
 }
-.Cap{
 
-    
-    width: 150px;
-    margin-left: 50px;
-     height: 150px;
+.Water {
+    width: 125px;
+    margin-left: 25px;
+    height: 75px;
     object-fit: contain;
-    padding: 10px;
+    padding: 5px;
     box-sizing: border-box;
 }
+
+.Cap {
+    width: 75px;
+    margin-left: 25px;
+    height: 75px;
+    object-fit: contain;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
 /*.items {
     display: flex;
     justify-content: center;
-    gap: 35px;
-    font-size: 40px;
-    margin-right: 55px;
+    gap: 17.5px;
+    font-size: 20px;
+    margin-right: 27.5px;
     color: #6F9B72;
-    
-    
-}/* 
+}*/
 
-.aside2 form { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
-.aside2 select, .aside2 input { flex: 1 1 44%; width: auto; min-width: 0; margin: 0; }
-.aside2 button { flex: 0 0 auto; margin: 14px auto 0; }
+.aside2 form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+}
 
+.aside2 select,
+.aside2 input {
+    flex: 1 1 44%;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+}
+
+.aside2 button {
+    flex: 0 0 auto;
+    margin: 7px auto 0;
+}
+
+/* عشان تظبط على أي شاشة */
+/* ترتيب تحت بعض على أي شاشة */
+/* عشان الصفحة تملا أي شاشة */
