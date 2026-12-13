@@ -1,80 +1,4 @@
-﻿/* .hero {
-	background-image: linear-gradient(rgba(0,0,0,0.1),rgb(0,0,0,0.1)),url("images/contact.jpg");
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
-	height: 350px;
-	width: 100%;
-	color: #006052;
-	padding-top: 40px;
-	padding-left: 30px;
-	margin: 0 0 40px;
-	font-size: 23px;
-}
-
-
-h2 {
-	font-family: Georgia, serif;
-	color: #144536;
-	margin-bottom: 18px;
-}
-
-.info p {
-	margin-bottom: 14px;
-	display: flex;
-	align-items: center;
-	gap: 12px;
-	font-size: 0.95rem;
-}
-
-.info i {
-	color: #144536;
-	width: 18px;
-}
-
-.social {
-	display: flex;
-	gap: 12px;
-}
-
-	.social a {
-		background: #144536;
-		color: #fff;
-		width: 36px;
-		height: 36px;
-		border-radius: 50%;
-		display: grid;
-		place-items: center;
-	}
-
-/* Form */
-/* .form-box {
-	background: #f2ede0;
-	padding: 30px;
-	border-radius: 14px;
-	box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-}
-
-	.form-box input, .form-box textarea {
-		width: 100%;
-		padding: 12px;
-		margin-bottom: 14px;
-		border: 1px solid #ddd;
-		border-radius: 6px;
-		background: #fff;
-	} */
-
-	/* .form-box button {
-		background: #144536;
-		color: #fff;
-		border: none;
-		padding: 12px 28px;
-		border-radius: 25px;
-		cursor: pointer;
-		font-weight: bold;
-	} */
-
-.hero {
+﻿.hero {
 	background-image: linear-gradient(rgba(0,0,0,0.1),rgb(0,0,0,0.1)),url("images/contact.jpg");
 	background-size: cover;
 	background-position: center;
@@ -147,12 +71,12 @@ flex:1;
 }
 
 	.form-box input, .form-box textarea {
-		display:block;
+	   display:block;
 		width: 100%;
 		padding: 12px 15px;
 		margin-bottom: 14px;
 		border: 1px solid #ddd;
-		border-radius: 8px;
+		border-radius: 6px;
 		background: #fff;
 		box-sizing:border-box;
 	}
@@ -166,7 +90,4 @@ flex:1;
 		cursor: pointer;
 		font-weight: bold;
 	}
-
-
-
 
