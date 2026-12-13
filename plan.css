@@ -589,12 +589,4 @@ footer *:not(.h){
      font-family: 'poppins' ,sans-serif !important;
 }
 
-header.header,
-footer,
-footer ul,
-footer p,
-footer h3{
-    margin-top:0;
-}
-
 
