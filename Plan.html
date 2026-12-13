@@ -4,12 +4,17 @@
   <meta charset="UTF-8">
 <meta name="description" content="toursim in Fayoum">
 <title>Discover Fayoum</title>
-<link rel="stylesheet" href="plan.css">
 <link rel="stylesheet" href="sharedstyle.css">
+<link rel="stylesheet" href="gallery1.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="page destination.css">
+<link rel="stylesheet" href="Magic.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="plan.css">
 </head>
 <body>
     
-    <div class="container"/>
+    <div class="container">
         <header class="header">
             <a href="#" class="brand">
                 <svg class="brand-icon"
@@ -28,13 +33,13 @@
             </a>
             <nav class="items">
                 <ul>
-                    <li><a href="#">Home</a></li>
+                    <li><a href="home.htm">Home</a></li>
 
-                    <li><a href="#">Destinations</a></li>
-                    <li><a href="#">Activities</a></li>
-                    <li><a href="#">Plan Your Trip</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="#">Contact</a></li>
+                    <li><a href="page destination.html">Destinations</a></li>
+                    <li><a href="Activities.html">Activities</a></li>
+                    <li><a href="Plan.html">Plan Your Trip</a></li>
+                    <li><a href="gallery1.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                     <li>
                         <div class="search">
 
@@ -65,88 +70,74 @@
 
     </ol>
 
-</section >
-<div class="p">
-    <div class="adventure-section leftside">
-        <div class="adventure">
-            Your Adventure<br>
-            Awaits... ♡
-            <br />
-        </div>
+</section>
+<aside class="aside1">
+    <caption>3-Day Itinerary Example</caption>
+<table border="1" >
+    <tr class="1">
+        <th>DAy 1</th>
+        <th>Arrive & Visit Wadi El Rayan</th>
+    </tr>
+    <tr class="2">
+        <th>DAy 2</th>
+        <th>Explore Lake Qarun & Tunis Village</th>
+    </tr>
+    <tr class="3">
+        <th>DAy 3</th>
+        <th>Discover Wadi El Rayan </th>
+    </tr>
 
-        <img src="images/Dashed Green Travel Route Pin (1).png" class="route">
+
+</table>
+
+
+</aside>
+
+
+<aside class="aside2">
+    <h1 class="plan">Plan Your Trip</h1>
+<form>
+
+<select class="site" name="Destination" value="site" required >
+    <option>Choose Destination</option>
+<option>Wadi El Rayan</option>
+<option>Lake Qarun</option>
+<option>Tunis Village</option>
+<option>Enchanted Lake</option>
+</select>
+
+<input  class= "Date" type="date">
+
+<select class="juide">
+    <option >Tour Guide</option>
+<option>Jana Hassan</option>
+<option>Ziad Ahmed</option>
+<option>Adam Mahmoud</option>
+<option>Farida Omar</option>
+<option>Yassin Ali</option>
+<option>Malak Mohamed</option>
+</select>
+
+<select class="travel-style">
+    <option value=" disabled selected">Select Travel Style</option>
+    <option value="Solo Trip">Solo Trip</option>
+    <option value="Family Trip">Family Trip</option>
+    <option value="Friends Trip">Friends Trip</option>
+    <option value="Couple Trip">Couple Trip</option>
+</select>
+<button>Get My Plan</button>
+</form>
+
+</aside>
+<div class="adventure-section">
+    <div class="adventure">
+        Your Adventure<br>
+        Awaits... ♡
     </div>
-    <div class="rightside">
-        <aside class="aside1">
 
-            <table border="1">
-                <caption>3-Day Itinerary Example</caption>
-                <tr class="1">
-                    <th>DAy 1</th>
-                    <th>Arrive & Visit Wadi El Rayan</th>
-                </tr>
-                <tr class="2">
-                    <th>DAy 2</th>
-                    <th>Explore Lake Qarun & Tunis Village</th>
-                </tr>
-                <tr class="3">
-                    <th>DAy 3</th>
-                    <th>Discover Wadi El Rayan </th>
-                </tr>
-
-
-            </table>
-
-
-        </aside>
-
-
-        <aside class="aside2">
-            <h1 class="plan">Plan Your Trip</h1>
-            <form>
-
-                <select class="site" name="Destination" value="site" required>
-                    <option>Choose Destination</option>
-                    <option>Wadi El Rayan</option>
-                    <option>Lake Qarun</option>
-                    <option>Tunis Village</option>
-                    <option>Enchanted Lake</option>
-                </select>
-
-                <input class="Date" type="date">
-
-                <select class="juide">
-                    <option>Tour Guide</option>
-                    <option>Jana Hassan</option>
-                    <option>Ziad Ahmed</option>
-                    <option>Adam Mahmoud</option>
-                    <option>Farida Omar</option>
-                    <option>Yassin Ali</option>
-                    <option>Malak Mohamed</option>
-                </select>
-
-                <select class="travel-style">
-                    <option value=" disabled selected">Select Travel Style</option>
-                    <option value="Solo Trip">Solo Trip</option>
-                    <option value="Family Trip">Family Trip</option>
-                    <option value="Friends Trip">Friends Trip</option>
-                    <option value="Couple Trip">Couple Trip</option>
-                </select>
-
-                <button>Get My Plan</button>
-            </form>
-
-        </aside>
-    </div>
-    <!--<div class="adventure-section leftside">
-        <div class="adventure">
-            Your Adventure<br>
-            Awaits... ♡
-        </div>
-
-        <img src="images/Dashed Green Travel Route Pin (1).png" class="route">
-    </div>-->
+    <img src="images/Dashed Green Travel Route Pin (1).png" class="route" class="route">
 </div>
+
 <main>
     <h2>Travel Tips</h2>
 <div class="Travel-Tips">
