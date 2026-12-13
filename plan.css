@@ -1,5 +1,7 @@
 body {
     background-color: #F5F2E5;
+    margin:0 !important;
+    padding: 0 !important;
 }
 body,container{
     margin:0 !important;
@@ -587,6 +589,12 @@ footer *:not(.h){
      font-family: 'poppins' ,sans-serif !important;
 }
 
-
+header.header,
+footer,
+footer ul;
+footer p;
+footer h3{
+    maring-top:0;
+}
 
 
