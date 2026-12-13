@@ -69,7 +69,7 @@
 			color: #064E3b;
 			font-size: 25px;
 			margin-bottom: 20px;
-			text-align: center;
+			text-align: center !important;
 		}
 
 
