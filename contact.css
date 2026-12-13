@@ -22,43 +22,56 @@ padding:50px 20px;
 }
 
 h2 {
-	font-family: Georgia, serif;
-	color: #144536;
-	margin-bottom: 18px;
+	font-size:18px;
+	margin-bottom:20px;
+	display:flex;
+	align-items:center;
+	gap:15px;
+	color:#222;
 }
 
 .info{
 flex:1;
 }
 .info p {
-	margin-bottom: 14px;
+	margin-bottom: 20px;
 	display: flex;
 	align-items: center;
-	gap: 12px;
-	font-size: 0.95rem;
+	gap: 15px;
+	font-size: 18px;
 }
 
 .info i {
 	color: #144536;
-	width: 18px;
-
+	width: 26px;
+    font-size: 22px;
 }
 
 .social {
 	display: flex;
-	gap: 12px;
+	gap: 15px;
+	margin-top:15px;
 }
 
 	.social a {
 		background: #144536;
 		color: #fff;
-		width: 36px;
-		height: 36px;
+		width: 43px;
+		height: 43px;
 		border-radius: 50%;
 		display: grid;
 		place-items: center;
 	}
+.social a:hover{
+	background-color:#1f5951;
+}
 
+.social a img{
+	width:22px;
+	height:22px;
+	object-fit:contain;
+	filter:brightness(0) invert(1);
+}
 /* Form */
 .form-box {
     flex:1.4;
