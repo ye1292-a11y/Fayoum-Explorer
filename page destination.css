@@ -34,7 +34,9 @@
 			border-radius: 20px;
 		}
 
-		.places h2 {
+
+
+section.places div h2 {
 			color: #064E3b;
 			text-align: center !important;
 		}
@@ -63,7 +65,7 @@
 		width: 100%;
 		margin-bottom: 15px;
 	}
-.com h2 {
+section.com h2 {
 			color: #064E3b;
 			font-size: 25px;
 			margin-bottom: 20px;
