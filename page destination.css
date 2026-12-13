@@ -38,6 +38,7 @@
 
 section.places div h2 {
 			color: #064E3b;
+	       display:block !important;
 			text-align: center !important;
 		}
 
@@ -69,6 +70,7 @@ section.com h2 {
 			color: #064E3b;
 			font-size: 25px;
 			margin-bottom: 20px;
+	         display:block !important;
 			text-align: center !important;
 		}
 
