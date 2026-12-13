@@ -50,14 +50,14 @@ a {
     align-items: center
 }
 
-    .search input {
+nav.search input {
         display: none;
     }
 
     .search:hover input {
         display: block;
         cursor: pointer;
-        border-radius: 10px;
+        border-radius: 10px !important;
         border: none
     }
 footer {
