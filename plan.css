@@ -246,7 +246,7 @@ select {
     margin-top: -210px;
 }
 
-button {
+.Steps button {
     color: aliceblue;
     background-color: #11443E;
     border-radius: 15px;
