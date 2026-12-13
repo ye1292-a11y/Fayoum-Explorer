@@ -1,7 +1,9 @@
 body {
     background-color: #F5F2E5;
 }
-
+body,container{
+    margin:0 !important;
+}
 /*header {
     background-color: #11443E;
     height: 75px;
@@ -581,6 +583,9 @@ header,header *{
     font-family: 'poppins' ,sans-serif !important;
 }
 
+footer *:not(.h){
+     font-family: 'poppins' ,sans-serif !important;
+}
 
 
 
