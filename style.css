@@ -28,7 +28,7 @@ body{
 .maine {
     width: 100%;
     min-height:350px;
-    background-image:url(images/main.jpeg);
+    background-image:url(C:/Users/yasme/Downloads/main.jpeg);
     background-repeat:no-repeat;
     background-position:center;
     background-size:cover;
@@ -99,7 +99,7 @@ body{
     padding-bottom:10px;
 }
 
- .sec {
+ .seci {
     color: #064E3b;
     width: 400px;
     margin: 0;
@@ -181,6 +181,7 @@ body{
     font-weight: bold;
     margin-top: 20px;
     margin-bottom: 20px;
+    margin-left:600px;
     padding: 5px;
     text-align: center;
     text-transform: capitalize;
@@ -226,6 +227,7 @@ body{
     transform:translateY(5px);
     box-shadow:rgba(0,0,0,0.12) 10px 0;
 }
+
 /*footer {
     background-color: #064E3b;
     width:100%;
