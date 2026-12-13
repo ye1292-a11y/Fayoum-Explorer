@@ -1,5 +1,3 @@
-
-
 body {
     background-color: #F5F2E5;
 }
@@ -381,3 +379,207 @@ main h2 {
 /* عشان تظبط على أي شاشة */
 /* ترتيب تحت بعض على أي شاشة */
 /* عشان الصفحة تملا أي شاشة */
+
+/* Responsive layout */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Steps */
+.Steps {
+    float: left;
+    width: 55%;
+}
+
+/* Itinerary table */
+.aside1 {
+    float: right;
+    width: 32%;
+    max-width: 500px;
+    margin: 15px 7% 0 2%;
+}
+
+/* Plan Your Trip form */
+.aside2 {
+    float: right;
+    clear: right;
+    width: 32%;
+    max-width: 500px;
+    margin: 10px 7% 0 2%;
+}
+
+/* Adventure section */
+.adventure-section {
+    float: left;
+    width: 55%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.adventure {
+    width: 25%;
+    flex-shrink: 0;
+    margin: 0;
+    font-size: clamp(22px, 2.3vw, 35px);
+}
+
+.route {
+    width: 75%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+/* Travel Tips */
+main {
+    clear: both;
+}
+
+/* Medium and small screens */
+/*@media screen and (max-width: 900px) {
+
+    .Steps {
+        float: none;
+        width: 100%;
+    }
+
+    .aside1,
+    .aside2 {
+        float: none;
+        clear: both;
+        width: 90%;
+        max-width: 500px;
+        margin: 20px auto;
+    }
+
+    .adventure-section {
+        float: none;
+        width: 90%;
+        margin: 35px auto;
+    }
+
+    .route {
+        width: 75%;
+        height: auto;
+    }
+
+}
+
+/* Mobile screens */
+@media screen and (max-width: 550px) {
+
+    .sec h1 {
+        font-size: 23px;
+    }
+
+    .Steps h2 {
+        font-size: 24px;
+    }
+
+    ol {
+        font-size: 16px;
+    }
+
+    .adventure-section {
+        width: 100%;
+        gap: 5px;
+    }
+
+    .adventure {
+        font-size: 20px;
+    }
+
+    .Travel-Tips {
+        flex-wrap: wrap;
+    }
+
+    .Travel-Tips div {
+        width: 45%;
+    }
+
+}
+
+/* Adventure layout */
+
+.adventure-section {
+    float: left;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0;
+    margin-top: -100px;
+    padding: 0;
+}
+
+.adventure {
+    width: 28%;
+    flex-shrink: 0;
+    font-size: clamp(30px, 3vw, 45px);
+    margin: 0;
+    text-align: center;
+}
+
+.route {
+    width: 72%;
+    height: auto;
+    object-fit: contain;
+    margin: 0;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+    .adventure-section {
+        float: none;
+        width: 90%;
+        margin: 20px auto;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 550px) {
+    .adventure {
+        font-size: 5px;
+        width: 30%;
+    }
+
+    .route {
+        width: 70%;
+    }
+}
+.adventure-section {
+    margin-top: -125px;
+}
+
+.adventure {
+    position: relative;
+    left: 100px;
+    bottom: 20px;
+}
+
+.route {
+    position: relative;
+    top: -15px;
+    left: 25px;
+}
+.adventure {
+    font-size: 38px;
+    
+}
+
+.route {
+    left: 5px;
+}
+
+
+
+
+
+
+
