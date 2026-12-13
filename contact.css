@@ -11,15 +11,16 @@
 	margin: 0 0 40px;
 	font-size: 23px;
 }
-main.c{
+
+.c{
 display:flex;
 flex-direction:row;
 justify-content:space-between;
 align-items:flex-start;
-gap:80px;
-max-width:1300px;
+gap:60px;
+max-width:1200px;
 margin:0 auto;
-padding:60px 20px;
+padding:50px 20px;
 }
 
 h2 {
@@ -62,8 +63,10 @@ flex:1;
 
 /* Form */
 .form-box {
-    flex:1.3;
+    flex:1.4;
+	display:flex;
 	background: #f2ede0;
+	flex-direction:colum;
 	padding: 30px;
 	border-radius: 14px;
 	box-shadow: 0 4px 12px rgba(0,0,0,0.05);
@@ -71,12 +74,12 @@ flex:1;
 }
 
 	.form-box input, .form-box textarea {
-	   display:block;
+	   display:block !important;
 		width: 100%;
 		padding: 12px 15px;
 		margin-bottom: 14px;
 		border: 1px solid #ddd;
-		border-radius: 6px;
+		border-radius: 8px;
 		background: #fff;
 		box-sizing:border-box;
 	}
