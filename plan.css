@@ -591,8 +591,8 @@ footer *:not(.h){
 
 header.header,
 footer,
-footer ul;
-footer p;
+footer ul,
+footer p,
 footer h3{
     maring-top:0;
 }
