@@ -36,7 +36,7 @@
 
 		.places h2 {
 			color: #064E3b;
-			text-align: center;
+			text-align: center !important;
 		}
 
 		.places p {
@@ -59,13 +59,11 @@
 			width: fit-content;
 		}
 
-
 	.com {
 		width: 100%;
 		margin-bottom: 15px;
 	}
-
-		.com h2 {
+.com h2 {
 			color: #064E3b;
 			font-size: 25px;
 			margin-bottom: 20px;
