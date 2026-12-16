@@ -12,7 +12,7 @@
 	font-size: 23px;
 }
 
-a {
+.crafts a {
 	display: flex;
 	text-decoration: none;
 	background-color: #064E3b;
@@ -53,6 +53,30 @@ a {
 	padding-left:30px;
 	padding-right:30px;
 	box-sizing:border-box;
+}
+.heritage a {
+		display: flex;
+		text-decoration: none;
+		background-color: #064E3b;
+		color: #ffffff;
+		font-size: 13px;
+		font-weight: 600;
+		padding: 8px 18px;
+		border-radius: 50px;
+		margin: 10px 0 0;
+		width: fit-content;
+	}
+ .ia a {
+	display: flex;
+	text-decoration: none;
+	background-color: #064E3b;
+	color: #ffffff;
+	font-size: 13px;
+	font-weight: 600;
+	padding: 8px 18px;
+	border-radius: 50px;
+	margin: 10px 0 0;
+	width: fit-content;
 }
 .seci {
 	color: #064E3b;
