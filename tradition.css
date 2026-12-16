@@ -109,3 +109,6 @@
 	width: fit-content;
 	padding-bottom: 10px;
 }
+html{
+	scroll-behavior:smooth;
+}
