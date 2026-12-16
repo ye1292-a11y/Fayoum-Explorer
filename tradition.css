@@ -1,0 +1,87 @@
+﻿.ia {
+	background-image: linear-gradient(rgba(0,0,0,0.1),rgb(0,0,0,0.1)),url("D.PNG");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 350px;
+	width: 100%;
+	color: #006052;
+	padding-top: 40px;
+	padding-left: 30px;
+	margin: 0 0 40px;
+	font-size: 23px;
+}
+
+a {
+	display: flex;
+	text-decoration: none;
+	background-color: #064E3b;
+	color: #ffffff;
+	font-size: 13px;
+	font-weight: 600;
+	padding: 8px 18px;
+	border-radius: 50px;
+	margin: 10px 0 0;
+	width: fit-content;
+}
+.crafts {
+	display: flex;
+	gap: 40px;
+	align-items:center;
+	justify-content:flex-start;
+	margin:40px auto;
+	padding:0 20px;
+
+}
+
+.image2 {
+	border-radius: 25px;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+	width: 600px;
+	height: 280px;
+	margin-top: 20px;
+	margin-bottom: 5px;
+	padding: 5px;
+	margin-left:0;
+}
+.heritage {
+	display: flex;
+	gap: 40px;
+	align-items: center;
+	justify-content: space-between;
+	margin: 50px 0;
+	padding-left:30px;
+	padding-right:30px;
+	box-sizing:border-box;
+}
+.seci {
+	color: #064E3b;
+	width: 400px;
+	margin: 0;
+	font-size: 18px;
+	font-weight: 500;
+	padding: 20px 0;
+	margin: 0 0 0 30px;
+	line-height: 25px;
+}
+.crafts h2 {
+	color: #064E3b;
+	font-family: serif;
+	font-size: 40px;
+	font-weight: bold;
+	border-bottom: 2px solid #064E3B;
+	white-space: nowrap;
+	width: fit-content;
+	padding-bottom: 10px;
+	
+}
+.heritage h2 {
+	color: #064E3b;
+	font-family: serif;
+	font-size: 40px;
+	font-weight: bold;
+	border-bottom: 2px solid #064E3B;
+	white-space: nowrap;
+	width: fit-content;
+	padding-bottom: 10px;
+}
